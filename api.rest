@@ -1,0 +1,35 @@
+### Add new link
+POST http://localhost:5000/api/links
+Content-Type: application/json
+
+{
+  "url": "http://localhost:5000/test-changing"
+}
+
+### Get all links
+GET http://localhost:5000/api/links
+
+### Check link
+POST http://localhost:5000/api/check/699ea8e59c11c36bb10be1c2
+
+
+### Test llm### Groq Chat Completion Test
+POST https://api.groq.com/openai/v1/chat/completions
+Content-Type: application/json
+Authorization: Bearer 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
+
+{
+  "model": "llama-3.3-70b-versatile",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain the importance of fast language models"
+    }
+  ]
+}
+
+### Get History
+GET http://localhost:5000/api/history/699eb568815bd1ec1bc97acf
+
+### Delete link
+DELETE http://localhost:5000/api/links/699eb568815bd1ec1bc97acf
